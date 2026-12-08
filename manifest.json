@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "biba.terminal-glass",
+  "name": "Terminal Glass",
+  "version": "1.0.0",
+  "author": "begnetoff",
+  "description": "Adjust terminal background transparency and blur.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Terminal Glass",
+    "description": "Adjust terminal background transparency and blur.",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

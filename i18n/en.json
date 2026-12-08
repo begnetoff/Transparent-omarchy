@@ -1,0 +1,12 @@
+{
+  "title": "Terminal Glass",
+  "transparency": "Background transparency",
+  "blur": "Blur",
+  "clear": "Off",
+  "soft": "Soft",
+  "strong": "Strong",
+  "system": "System",
+  "applyError": "Couldn’t apply the settings",
+  "save": "Save",
+  "saved": "Saved"
+}
